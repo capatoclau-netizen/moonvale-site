@@ -278,4 +278,8 @@ h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.2; }
 .veteran h3 { margin: 0 0 6px; color: var(--gold-t, #e2b04a); }
 .veteran p { margin: 0; }
 @media (max-width: 760px) { .vault { grid-template-columns: 1fr; } }
+.split { list-style: none; margin: 22px auto 0; padding: 0; max-width: 760px; display: flex; flex-direction: column; gap: 8px; }
+.split li { display: flex; align-items: center; gap: 14px; padding: 10px 16px; border-radius: 12px; background: rgba(14, 10, 36, 0.78); border: 1px solid rgba(226, 176, 74, 0.45); }
+.split li b { min-width: 52px; text-align: right; font-size: 1.15rem; color: var(--gold-t, #e2b04a); }
+.split li.s-vault { border: 2px solid var(--gold-t, #e2b04a); font-weight: 700; }
 

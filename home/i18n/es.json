@@ -146,5 +146,21 @@
   "pre.v3t": "Si no se lanza, se devuelve todo",
   "pre.v3": "Si la moneda no sale antes del 15/12/2026, cada comprador recibe todo su SOL de vuelta, en la billetera que pagó.",
   "pre.vet.t": "¿Fuiste Founder en Moonvale?",
-  "pre.vet.d": "Las 115 billeteras Founder de Moonvale tienen el paquete Veterano: el contenido de Luna Llena más el título Veterano de Moonvale, por 1 SOL en vez de 1,5. El juego reconoce tu billetera en la Tienda."
+  "pre.vet.d": "Las 115 billeteras Founder de Moonvale tienen el paquete Veterano: el contenido de Luna Llena más el título Veterano de Moonvale, por 1 SOL en vez de 1,5. El juego reconoce tu billetera en la Tienda.",
+  "mon.title": "A dónde va el dinero",
+  "mon.lead": "Cada 1 SOL de venta después del lanzamiento se reparte automáticamente en billeteras públicas. Estas reglas no cambian sin 7 días de aviso.",
+  "mon.vault": "Bóveda de recompensas de los jugadores (bloqueada 60 días)",
+  "mon.burn": "Recompra y quema del token, cada día a las 21:00 (Brasilia), con txid publicado",
+  "mon.dev": "Desarrollo y servidores",
+  "mon.team": "Equipo",
+  "mon.ref": "Referidos (solo compras confirmadas de jugadores nuevos)",
+  "mon.events": "Premios semanales (ranking)",
+  "mon.creators": "YouTubers y creadores",
+  "mon.presale": "La preventa es distinta: el 100% va a la bóveda de los jugadores.",
+  "mon.rtitle": "Quién cobra y cómo (nunca en token)",
+  "mon.r1": "Equipo, desarrollo y creadores cobran solo en SOL de esas partes. Nunca reciben el token del juego: ni de la bóveda, ni de la conversión diaria, ni de premios.",
+  "mon.r2": "YouTubers: US$ 100 por video acordado, pagado en SOL al publicarse el video (revisamos el enlace y pagamos). Nada por adelantado. Cada pago se publica con el enlace y el txid.",
+  "mon.r3": "Desarrollo y equipo cobran una vez al mes de sus propias billeteras, con informe público de lo que salió y para qué.",
+  "mon.r4": "Las cuentas del equipo quedan fuera de la conversión diaria y del ranking pagado. No tenemos token para vender.",
+  "mon.r5": "Nadie toca la bóveda: está bloqueada en el contrato, ni nosotros podemos sacar."
 }

@@ -27,7 +27,7 @@ function detect() {
 
 async function load(l) {
   if (!cache[l]) {
-    const r = await fetch(`/home/i18n/${l}.json?v=d00a3260e6`);
+    const r = await fetch(`/home/i18n/${l}.json?v=c0285dd86f`);
     if (!r.ok) throw new Error(`i18n ${l}: ${r.status}`);
     cache[l] = await r.json();
   }

@@ -146,5 +146,21 @@
   "pre.v3t": "Se não lançar, volta tudo",
   "pre.v3": "Se a moeda não sair até 15/12/2026, cada comprador recebe todo o SOL de volta, na carteira que pagou.",
   "pre.vet.t": "Foi Founder no Moonvale?",
-  "pre.vet.d": "As 115 carteiras Founder do Moonvale têm o kit Veterano: o conteúdo do Lua Cheia mais o título Veterano de Moonvale, por 1 SOL em vez de 1,5. O jogo reconhece sua carteira na Loja."
+  "pre.vet.d": "As 115 carteiras Founder do Moonvale têm o kit Veterano: o conteúdo do Lua Cheia mais o título Veterano de Moonvale, por 1 SOL em vez de 1,5. O jogo reconhece sua carteira na Loja.",
+  "mon.title": "Para onde vai o dinheiro",
+  "mon.lead": "Cada 1 SOL de venda depois do lançamento é dividido automaticamente em carteiras públicas. Estas regras não mudam sem 7 dias de aviso.",
+  "mon.vault": "Cofre de recompensas dos jogadores (travado 60 dias)",
+  "mon.burn": "Recompra e queima do token, todo dia às 21h (Brasília), com txid publicado",
+  "mon.dev": "Desenvolvimento e servidores",
+  "mon.team": "Equipe",
+  "mon.ref": "Indicações (só compra confirmada de jogador novo)",
+  "mon.events": "Prêmios semanais (ranking)",
+  "mon.creators": "YouTubers e criadores",
+  "mon.presale": "A pré-venda é diferente: 100% vai para o cofre dos jogadores.",
+  "mon.rtitle": "Quem recebe e como (nunca em token)",
+  "mon.r1": "Equipe, desenvolvimento e criadores recebem só em SOL, dessas partes. Nunca recebem o token do jogo: nem do cofre, nem da conversão diária, nem de prêmio.",
+  "mon.r2": "YouTubers: US$ 100 por vídeo combinado, pago em SOL na publicação do vídeo (conferimos o link e pagamos). Nada adiantado. Todo pagamento é publicado com o link e o txid.",
+  "mon.r3": "Desenvolvimento e equipe recebem uma vez por mês, das próprias carteiras, com relatório público do que saiu e para quê.",
+  "mon.r4": "As contas da equipe ficam fora da conversão diária e do ranking pago. A gente não tem token para vender.",
+  "mon.r5": "Ninguém mexe no cofre: ele fica travado no contrato, nem a gente consegue tirar."
 }

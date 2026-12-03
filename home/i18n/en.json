@@ -146,5 +146,21 @@
   "pre.v3t": "No launch, full refund",
   "pre.v3": "If the coin is not out by 12/15/2026, every buyer gets all their SOL back, to the wallet that paid.",
   "pre.vet.t": "Were you a Moonvale Founder?",
-  "pre.vet.d": "The 115 Moonvale Founder wallets get the Veteran pack: the Full Moon content plus the Moonvale Veteran title, for 1 SOL instead of 1.5. The game recognises your wallet in the Shop."
+  "pre.vet.d": "The 115 Moonvale Founder wallets get the Veteran pack: the Full Moon content plus the Moonvale Veteran title, for 1 SOL instead of 1.5. The game recognises your wallet in the Shop.",
+  "mon.title": "Where the money goes",
+  "mon.lead": "Every 1 SOL of a sale after launch is split automatically into public wallets. These rules never change without 7 days notice.",
+  "mon.vault": "Players' reward vault (locked 60 days)",
+  "mon.burn": "Token buyback and burn, every day at 21:00 (Brasília), txid published",
+  "mon.dev": "Development and servers",
+  "mon.team": "Team",
+  "mon.ref": "Referrals (confirmed purchases of new players only)",
+  "mon.events": "Weekly prizes (ranking)",
+  "mon.creators": "YouTubers and creators",
+  "mon.presale": "The presale is different: 100% goes to the players' vault.",
+  "mon.rtitle": "Who gets paid and how (never in token)",
+  "mon.r1": "Team, development and creators are paid only in SOL, from these shares. They never receive the game token: not from the vault, the daily conversion or prizes.",
+  "mon.r2": "YouTubers: US$100 per agreed video, paid in SOL when the video is published (we check the link and pay). Nothing in advance. Every payment is published with the link and txid.",
+  "mon.r3": "Development and team are paid once a month from their own wallets, with a public report of what went out and why.",
+  "mon.r4": "Team accounts are left out of the daily conversion and paid rankings. We hold no token to sell.",
+  "mon.r5": "Nobody touches the vault: it is locked in the contract, not even we can take it out."
 }
