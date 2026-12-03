@@ -67,7 +67,7 @@
   "coll.up.text": "Tres torres de 5 estrellas se convierten en 1 de la rareza siguiente, con 1 estrella. De Rara en adelante, solo por fusión.",
   "stars": "{n} estrellas",
   "pre.title": "Preventa: packs fundadores",
-  "pre.lead": "Packs por tiempo limitado, hasta el lanzamiento de la moneda. Ya usas todo ahora, en la demo.",
+  "pre.lead": "Solo 375 paquetes en total, y solo 5 Cosmos. Se venden hasta el lanzamiento de la moneda (15/12) y nunca más. Ya lo usas todo ahora, en la demo.",
   "pack.broto": "Brote",
   "pack.guardiao": "Guardián",
   "pack.luacheia": "Luna Llena",
@@ -96,7 +96,7 @@
   "pre.note": "La compra se hace dentro del juego: Tienda, Packs fundadores, con pago en SOL. Las vidas máximas y la recarga no se suman entre packs (vale el mejor).",
   "pre.buy": "Comprar en el juego",
   "pre.rules": "Reglas de la preventa",
-  "pre.r1": "El 100% del SOL de la preventa compra la nueva moneda de Moonvale Defensa en el lanzamiento y forma la reserva de recompensas de los jugadores.",
+  "pre.r1": "El 100% del SOL de la preventa compra la nueva moneda en el lanzamiento y se convierte en la bóveda de recompensas de los jugadores, bloqueada 60 días en un contrato público que libera 1/60 por día.",
   "pre.r2": "Si la moneda no se lanza antes del 15/12/2026 (hora de Brasilia), cada comprador recibe todo el SOL de vuelta, en la misma billetera que pagó.",
   "pre.r3": "No hay garantía del valor de la moneda: su precio puede subir, bajar o llegar a cero.",
   "pre.r4": "El pack queda ligado a tu cuenta (tu billetera) y vale en el lanzamiento. Ya usas todo ahora, en la demo.",
@@ -138,5 +138,13 @@
   "road.season.d": "Nueva ruta del pase de temporada, con marcos y títulos nuevos.",
   "road.twin.tag": "Enero de 2027",
   "road.twin.t": "Mapa 4: Valle Gemelo",
-  "road.twin.d": "El mapa más difícil, para quien llegó lejos con su colección."
+  "road.twin.d": "El mapa más difícil, para quien llegó lejos con su colección.",
+  "pre.v1t": "El 100% va a la bóveda",
+  "pre.v1": "Todo el SOL de la preventa se convierte en la bóveda de recompensas de los jugadores. Nada va al equipo.",
+  "pre.v2t": "Bóveda bloqueada 60 días",
+  "pre.v2": "En el lanzamiento, la bóveda entra en un contrato de bloqueo público: ni el equipo puede tocarla. Libera 1/60 por día, solo para pagar a los jugadores.",
+  "pre.v3t": "Si no se lanza, se devuelve todo",
+  "pre.v3": "Si la moneda no sale antes del 15/12/2026, cada comprador recibe todo su SOL de vuelta, en la billetera que pagó.",
+  "pre.vet.t": "¿Fuiste Founder en Moonvale?",
+  "pre.vet.d": "Las 115 billeteras Founder de Moonvale tienen el paquete Veterano: el contenido de Luna Llena más el título Veterano de Moonvale, por 1 SOL en vez de 1,5. El juego reconoce tu billetera en la Tienda."
 }

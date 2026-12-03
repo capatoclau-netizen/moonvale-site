@@ -269,3 +269,13 @@ h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.2; }
   .wallet-b .btn { flex: 1; }
   .rules { padding: 18px 16px; }
 }
+
+/* owner 03/12: the vault promises + the Veterano block */
+.vault { margin: 24px auto 0; max-width: 980px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.vault-i { padding: 16px 18px; border-radius: 14px; background: rgba(14, 10, 36, 0.78); border: 2px solid var(--gold-t, #e2b04a); display: flex; flex-direction: column; gap: 6px; }
+.vault-i b { color: var(--gold-t, #e2b04a); font-size: 1.05rem; }
+.veteran { margin: 22px auto 0; max-width: 760px; padding: 16px 20px; border-radius: 14px; text-align: center; background: rgba(60, 44, 12, 0.7); border: 2px solid var(--gold-t, #e2b04a); }
+.veteran h3 { margin: 0 0 6px; color: var(--gold-t, #e2b04a); }
+.veteran p { margin: 0; }
+@media (max-width: 760px) { .vault { grid-template-columns: 1fr; } }
+

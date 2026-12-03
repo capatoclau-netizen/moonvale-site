@@ -67,7 +67,7 @@
   "coll.up.text": "Três torres de 5 estrelas viram 1 da raridade seguinte, com 1 estrela. Da Rara em diante, só por fusão.",
   "stars": "{n} estrelas",
   "pre.title": "Pré-venda: pacotes fundadores",
-  "pre.lead": "Pacotes por tempo limitado, até o lançamento da moeda. Você já usa tudo agora, na demo.",
+  "pre.lead": "Só 375 pacotes no total, e só 5 Cosmos. Vendidos até o lançamento da moeda (15/12) e nunca mais. Você já usa tudo agora, na demo.",
   "pack.broto": "Broto",
   "pack.guardiao": "Guardião",
   "pack.luacheia": "Lua Cheia",
@@ -96,7 +96,7 @@
   "pre.note": "A compra é feita dentro do jogo: Loja, Pacotes fundadores, com pagamento em SOL. Vidas máximas e recarga não se somam entre pacotes (vale o melhor).",
   "pre.buy": "Comprar no jogo",
   "pre.rules": "Regras da pré-venda",
-  "pre.r1": "100% do SOL da pré-venda compra a nova moeda do Moonvale Defesa no lançamento e vira a reserva de recompensas dos jogadores.",
+  "pre.r1": "100% do SOL da pré-venda compra a nova moeda no lançamento e vira o cofre de recompensas dos jogadores, travado por 60 dias num contrato público que solta 1/60 por dia.",
   "pre.r2": "Se a moeda não for lançada até 15/12/2026 (horário de Brasília), cada comprador recebe todo o SOL de volta, na mesma carteira que pagou.",
   "pre.r3": "Não há garantia de valor da moeda: o preço pode subir, cair ou chegar a zero.",
   "pre.r4": "O pacote fica ligado à sua conta (a sua carteira) e vale no lançamento. Você já usa tudo agora, na demo.",
@@ -138,5 +138,13 @@
   "road.season.d": "Nova trilha do passe da temporada, com molduras e títulos novos.",
   "road.twin.tag": "Janeiro de 2027",
   "road.twin.t": "Mapa 4: Vale Gêmeo",
-  "road.twin.d": "O mapa mais difícil, para quem chegou longe na coleção."
+  "road.twin.d": "O mapa mais difícil, para quem chegou longe na coleção.",
+  "pre.v1t": "100% vai para o cofre",
+  "pre.v1": "Todo SOL da pré-venda vira o cofre de recompensas dos jogadores. Nada dele vai para a equipe.",
+  "pre.v2t": "Cofre travado por 60 dias",
+  "pre.v2": "No lançamento, o cofre entra num contrato de trava público: nem a equipe consegue mexer. Ele solta 1/60 por dia, só para pagar os jogadores.",
+  "pre.v3t": "Se não lançar, volta tudo",
+  "pre.v3": "Se a moeda não sair até 15/12/2026, cada comprador recebe todo o SOL de volta, na carteira que pagou.",
+  "pre.vet.t": "Foi Founder no Moonvale?",
+  "pre.vet.d": "As 115 carteiras Founder do Moonvale têm o kit Veterano: o conteúdo do Lua Cheia mais o título Veterano de Moonvale, por 1 SOL em vez de 1,5. O jogo reconhece sua carteira na Loja."
 }
